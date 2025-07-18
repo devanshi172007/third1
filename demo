@@ -1,0 +1,13 @@
+<form>
+<leble> name <label>
+<label> Username : </label>
+                <input type="text" name="text" id="text">
+ <br><br>
+                <label> Password :</label>
+                <input type="text" name="text" id="text"><br><br>
+
+                <input type="submit" name="login" value="login"> 
+
+                
+            </form>
+    
